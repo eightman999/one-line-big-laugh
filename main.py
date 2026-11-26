@@ -1,6 +1,6 @@
 import os
 
-LINE = "I asked my smart fridge for life advice and it said, 'Let it go, it has been in there since March and so have you, emotionally.'"
+LINE = "My smart fridge just filed a restraining order: apparently opening it 14 times a night hoping the snacks upgraded is not a growth mindset."
 
 
 def main() -> None:
